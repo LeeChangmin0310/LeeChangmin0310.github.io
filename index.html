@@ -47,38 +47,62 @@
     <section class="section research" id="research" aria-labelledby="research-title">
       <h2 id="research-title">Research</h2>
       <p class="section-lead">I want to understand how neural activity represents what we see and how we intend to move, and how well we can decode that information in new settings.</p>
-      <div class="research-grid">
-        <div class="research-topics">
-          <article>
-            <h3>EEG-based visual decoding</h3>
-            <p>I study how to retrieve and reconstruct viewed images from EEG, including whether decoders generalize to visual categories they have not seen during training. In Define–Align–Fuse, we aligned EEG with visual features from multiple layers of CLIP.</p>
-            <a href="https://doi.org/10.1109/BCI69045.2026.11435103">Define–Align–Fuse paper</a>
-          </article>
-          <article>
-            <h3>Motor decoding and intracortical BCIs</h3>
-            <p>In an offline study, adding macaque recordings during human-specific training improved movement-direction decoding for all three human participants. Direct reuse of a macaque-trained decoder reduced accuracy in the primary analysis.</p>
-            <a href="https://www.apcmbe2026.org/index.php?ACT=View_Abs&amp;GP=program%2Fdaily&amp;SH=NON&amp;num=P-T07-0608">APCMBE 2026 poster abstract</a>
-          </article>
+      <p class="research-context"><a href="http://mailab.korea.ac.kr/research/team_bci.html">MAI Lab BCI team</a></p>
+
+      <article class="study-row">
+        <div class="study-description">
+          <h3>EEG-based visual decoding</h3>
+          <p>I study how to retrieve and reconstruct viewed images from EEG, including whether decoders generalize to visual categories they have not seen during training. In Define–Align–Fuse, we aligned EEG with visual features from multiple layers of CLIP.</p>
+          <a href="https://doi.org/10.1109/BCI69045.2026.11435103">Define–Align–Fuse paper</a>
         </div>
         <figure class="research-figure">
-          <img src="/images/work-1.png" width="720" height="405" alt="Diagram of two EEG processing streams aligned with image features for retrieval." loading="lazy">
-          <figcaption>Dual-stream EEG-to-image retrieval from earlier work.</figcaption>
+          <a href="/images/work-1.png" aria-label="Open full-size EEG-to-image retrieval diagram">
+            <img src="/images/work-1.png" width="720" height="405" alt="Two EEG processing streams aligned with image features for image retrieval." loading="lazy">
+          </a>
+          <figcaption>Dual-stream EEG-to-image retrieval schematic from earlier work.</figcaption>
         </figure>
-      </div>
+      </article>
+
+      <article class="study-row">
+        <div class="study-description">
+          <h3>Motor decoding and intracortical BCIs</h3>
+          <p>In an offline pilot, we tested two uses of macaque recordings for human movement-direction decoding. One reused a macaque-trained decoder, and the other added macaque recordings during human-specific training.</p>
+          <a href="https://www.apcmbe2026.org/index.php?ACT=View_Abs&amp;GP=program%2Fdaily&amp;SH=NON&amp;num=P-T07-0608">APCMBE 2026 poster abstract</a>
+        </div>
+        <figure class="research-figure result-figure">
+          <figcaption id="motor-caption">Accuracy change vs. human-only training</figcaption>
+          <table aria-labelledby="motor-caption" aria-describedby="motor-note">
+            <thead><tr><th scope="col">Reuse strategy</th><th scope="col">Change</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Reuse the macaque-trained decoder</th><td>−4.82 pp</td></tr>
+              <tr><th scope="row">Add macaque data during human-specific training</th><td>+4.56 pp</td></tr>
+            </tbody>
+          </table>
+          <p id="motor-note">Median paired change across three human participants in the primary logistic-regression analysis. pp = percentage points.</p>
+        </figure>
+      </article>
 
       <details class="earlier-projects">
         <summary>Earlier projects</summary>
         <p>My undergraduate work included physiological signal modeling and interactive VR generation.</p>
+        <article class="study-row">
+          <div class="study-description">
+            <h3>Text2VR</h3>
+            <p>A pipeline that converts a text prompt into an interactive VR scene and a runnable Unity project.</p>
+            <a href="https://github.com/Text2VR/Text2VR">Project repository</a>
+          </div>
+          <figure class="research-figure">
+            <a href="/images/work-3.png" aria-label="Open full-size Text2VR pipeline diagram">
+              <img src="/images/work-3.png" width="1931" height="1040" alt="Text2VR pipeline for scene decomposition, background generation, and interactive asset alignment." loading="lazy">
+            </a>
+            <figcaption>Text2VR pipeline from a text prompt to an interactive Unity scene.</figcaption>
+          </figure>
+        </article>
         <div class="earlier-grid">
           <article>
             <h3>ReMOTION-Temporal</h3>
             <p>Temporal modeling of remote photoplethysmography (rPPG) for emotion recognition.</p>
             <a href="https://github.com/LeeChangmin0310/ReMOTION-Temporal">Code and model overview</a>
-          </article>
-          <article>
-            <h3>Text2VR</h3>
-            <p>A pipeline that converts a text prompt into an interactive VR scene and a runnable Unity project.</p>
-            <a href="https://github.com/Text2VR/Text2VR">Project repository</a>
           </article>
           <article>
             <h3>EEG Foundation Challenge 2025</h3>
@@ -91,10 +115,6 @@
             <a href="https://github.com/LeeChangmin0310/2024_KASI_KAIST_Space_AI_Competition">Project repository</a>
           </article>
         </div>
-        <figure class="research-figure diagram-wide">
-          <img src="/images/work-3.png" width="1931" height="1040" alt="Text2VR pipeline stages for scene decomposition, background generation, and interactive asset alignment." loading="lazy">
-          <figcaption>Text2VR pipeline for generating an interactive Unity scene.</figcaption>
-        </figure>
       </details>
     </section>
 
