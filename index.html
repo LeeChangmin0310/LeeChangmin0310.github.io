@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Chang-Min Lee is an integrated M.S.–Ph.D. student at Korea University’s MAI Lab working on neural decoding and brain–computer interfaces.">
-  <meta name="theme-color" content="#f9faf7">
+  <script src="/theme.js"></script>
   <link rel="canonical" href="https://leechangmin0310.github.io/">
   <link rel="stylesheet" href="/site.css">
   <title>Chang-Min Lee | Neural Decoding and Brain–Computer Interfaces</title>
@@ -19,17 +19,21 @@
         <a href="/#publications">Publications</a>
         <a href="/#awards">Awards</a>
         <a href="/cv.html">CV</a>
+        <select class="theme-picker" aria-label="Color theme" hidden>
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
       </nav>
     </div>
   </header>
   <main class="container home" id="content">
-    <section class="hero" id="research" aria-labelledby="page-title">
+    <section class="hero" id="about" aria-labelledby="page-title">
       <div class="intro">
         <h1 id="page-title">Chang-Min Lee</h1>
         <p class="affiliation">Integrated M.S.–Ph.D. student in Artificial Intelligence<br>
           <a href="http://mailab.korea.ac.kr/">MAI Lab</a>, Korea University</p>
         <p>I work on neural decoding for brain–computer interfaces, with a current focus on EEG-based visual decoding. I’m also interested in motor decoding and intracortical BCIs.</p>
-        <p>Longer term, I want to use computational models of neural activity to understand how the brain represents what we see and the movements we intend to make.</p>
         <ul class="profile-links" aria-label="Profile links">
           <li><a href="mailto:lbrightjade@korea.ac.kr">Email</a></li>
           <li><a href="https://scholar.google.com/citations?user=HAbsylwAAAAJ">Google Scholar</a></li>
@@ -40,19 +44,76 @@
       <img class="portrait" src="/images/profile.jpg" width="1280" height="1647" alt="Portrait of Chang-Min Lee" fetchpriority="high">
     </section>
 
+    <section class="section research" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research</h2>
+      <p class="section-lead">I want to understand how neural activity represents what we see and how we intend to move, and how well we can decode that information in new settings.</p>
+      <div class="research-grid">
+        <div class="research-topics">
+          <article>
+            <h3>EEG-based visual decoding</h3>
+            <p>I study how to retrieve and reconstruct viewed images from EEG, including whether decoders generalize to visual categories they have not seen during training. In Define–Align–Fuse, we aligned EEG with visual features from multiple layers of CLIP.</p>
+            <a href="https://doi.org/10.1109/BCI69045.2026.11435103">Define–Align–Fuse paper</a>
+          </article>
+          <article>
+            <h3>Motor decoding and intracortical BCIs</h3>
+            <p>In an offline study, adding macaque recordings during human-specific training improved movement-direction decoding for all three human participants. Direct reuse of a macaque-trained decoder reduced accuracy in the primary analysis.</p>
+            <a href="https://www.apcmbe2026.org/index.php?ACT=View_Abs&amp;GP=program%2Fdaily&amp;SH=NON&amp;num=P-T07-0608">APCMBE 2026 poster abstract</a>
+          </article>
+        </div>
+        <figure class="research-figure">
+          <img src="/images/work-1.png" width="720" height="405" alt="Diagram of two EEG processing streams aligned with image features for retrieval." loading="lazy">
+          <figcaption>Dual-stream EEG-to-image retrieval from earlier work.</figcaption>
+        </figure>
+      </div>
+
+      <details class="earlier-projects">
+        <summary>Earlier projects</summary>
+        <p>My undergraduate work included physiological signal modeling and interactive VR generation.</p>
+        <div class="earlier-grid">
+          <article>
+            <h3>ReMOTION-Temporal</h3>
+            <p>Temporal modeling of remote photoplethysmography (rPPG) for emotion recognition.</p>
+            <a href="https://github.com/LeeChangmin0310/ReMOTION-Temporal">Code and model overview</a>
+          </article>
+          <article>
+            <h3>Text2VR</h3>
+            <p>A pipeline that converts a text prompt into an interactive VR scene and a runnable Unity project.</p>
+            <a href="https://github.com/Text2VR/Text2VR">Project repository</a>
+          </article>
+          <article>
+            <h3>EEG Foundation Challenge 2025</h3>
+            <p>Team project on cross-task and cross-subject EEG decoding.</p>
+            <a href="https://eeg2025.github.io/">Challenge overview</a>
+          </article>
+          <article>
+            <h3>KASI–KAIST Space AI Competition</h3>
+            <p>A computer vision project on detecting solar events.</p>
+            <a href="https://github.com/LeeChangmin0310/2024_KASI_KAIST_Space_AI_Competition">Project repository</a>
+          </article>
+        </div>
+        <figure class="research-figure diagram-wide">
+          <img src="/images/work-3.png" width="1931" height="1040" alt="Text2VR pipeline stages for scene decomposition, background generation, and interactive asset alignment." loading="lazy">
+          <figcaption>Text2VR pipeline for generating an interactive Unity scene.</figcaption>
+        </figure>
+      </details>
+    </section>
+
     <section class="section" id="publications" aria-labelledby="publications-title">
       <h2 id="publications-title">Publications</h2>
       <ol class="entry-list">
         <li>
           <span class="entry-title"><a href="https://doi.org/10.1109/BCI69045.2026.11435103">Define–Align–Fuse: Dual-Stream EEG-Vision Alignment using Hierarchical CLIP Representation</a></span>
+          <span class="authors">Chang-Min Lee, Jun-Mo Kim, Yebin Choi, Woohyeok Choi, and Tae-Eui Kam</span>
           <span class="entry-meta">IEEE BCI Winter, 2026</span>
         </li>
         <li>
           <span class="entry-title"><a href="https://doi.org/10.3390/s25133995">Emotion Recognition from rPPG via Physiologically Inspired Temporal Encoding and Attention-Based Curriculum Learning</a></span>
+          <span class="authors">Changmin Lee, Hyunwoo Lee, and Mincheol Whang</span>
           <span class="entry-meta">Sensors 25(13), 3995, 2025 <span class="entry-links"><a href="https://github.com/LeeChangmin0310/ReMOTION-Temporal">Code</a></span></span>
         </li>
         <li>
           <span class="entry-title"><a href="https://doi.org/10.22819/kscg.2025.38.8.004">Text2VR: A Modular Pipeline for Interactive VR Scenes from a Single Text Prompt</a></span>
+          <span class="authors">Chang-Min Lee, Sooyoun Myoung, Moonsik An, Youngin Jin, and Eui Chul Lee</span>
           <span class="entry-meta">Journal of Computer Games and Contents 38(8), 31–41, 2025</span>
         </li>
       </ol>
@@ -75,6 +136,7 @@
         <li>
           <span class="entry-title"><a href="https://neural-interfaces26.github.io/awards.html">Best all-round performance</a></span>
           <span class="entry-meta">Yneuro cross-track team award, KU_MAILAB · EEG/EMG Foundation Challenge, NeurIPS 2026</span>
+          <span class="entry-meta">5th in EEG-to-Image, 13th in BCI Decoding, and 12th in Sleep Onset Detection.</span>
         </li>
         <li>
           <span class="entry-title"><a href="https://eeg2025.github.io/">18th place</a></span>
